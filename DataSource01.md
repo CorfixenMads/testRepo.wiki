@@ -8,5 +8,5 @@ Here's a little list
 
 **Some Bold Text**
 
-An images!!!
+An image!!!
 ![MfDDataCollectionOverview drawio](https://github.com/CorfixenMads/testRepo/assets/145460017/3fd4c5ef-467f-47e4-9eac-f9176c0dd643)
