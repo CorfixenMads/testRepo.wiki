@@ -2,20 +2,16 @@ Welcome to the testRepo wiki!
 
 How to I add subpages in a hierarchical manner?
 
-[MfD Metadata](MfD_Metadata)
-[MfD Taxonomy](MfD_Taxonomy)
-[LiDAR Images](LiDAR_Images)
-[Soil Maps](SoilMaps)
+Here's a little list
+* [MfD Metadata](MfD_Metadata)
+* [MfD Taxonomy](MfD_Taxonomy)
+* [LiDAR Images](LiDAR_Images)
+* [Soil Maps](SoilMaps)
 
 ```python
 def py_func():
    return render_as_py_code()
 ```
-
-Here's a little list
-* Point 1
-* Point 2
-* ...
 
 **Some Bold Text**
 
