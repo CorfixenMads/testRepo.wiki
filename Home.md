@@ -16,8 +16,4 @@ def py_func():
 
 **Some Bold Text**
 
-
-![MfDDataCollectionOverview](https://github.com/CorfixenMads/testRepo/assets/145460017/062857c3-4423-40b7-96f5-53518dca2619)
-
-An image!!!
-![MfDDataCollectionOverview drawio](https://github.com/CorfixenMads/testRepo/assets/145460017/3fd4c5ef-467f-47e4-9eac-f9176c0dd643)
+![MfDDataCollectionOverview](https://github.com/CorfixenMads/testRepo/assets/145460017/b74fc874-6846-4104-a8d1-031dc6663763)
