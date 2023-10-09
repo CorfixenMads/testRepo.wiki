@@ -1,1 +1,1 @@
-![text](https://github.com/CorfixenMads/testRepo/blob/main/MfDDataCollectionOverview.drawio.png)
+![text](https://github.com/CorfixenMads/testRepo/blob/main/MfDDataCollectionOverview.drawio.svg)
